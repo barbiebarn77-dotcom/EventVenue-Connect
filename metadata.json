@@ -1,0 +1,6 @@
+{
+  "name": "Briarwood Estate",
+  "description": "Private botanical conservatory and stone chapel for weddings, baptisms, and milestone celebrations with member accounts, Google sign-in, and database-ready booking APIs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
